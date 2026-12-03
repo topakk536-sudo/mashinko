@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <title>Машинка</title>
+  <style>
+    body {
+      margin: 0;
+      overflow: hidden;
+    }
+
+    .car {
+      width: 200px;
+      height: 115px;
+      position: absolute;
+      top: 150px;
+      left: -200px;
+      animation: go 3s forwards;
+    }
+
+    .top {
+      width: 110px;
+      height: 60px;
+      background: red;
+      margin-left: 35px;
+      padding-top: 5px;
+    }
+
+    img {
+      width: 70px;
+      height: 55px;
+      object-fit: cover;
+      margin-left: 30px;
+    }
+
+    .body {
+      width: 200px;
+      height: 40px;
+      background: red;
+    }
+
+    .wheel {
+      width: 30px;
+      height: 30px;
+      background: black;
+      border-radius: 50%;
+      position: absolute;
+      bottom: 0;
+    }
+
+    .w1 { left: 25px; }
+    .w2 { right: 25px; }
+
+    @keyframes go {
+      from { left: -200px; }
+      to { left: calc(100% - 250px); }
+    }
+  </style>
+</head>
+<body>
+  <div class="car">
+    <div class="top">
+      <img src="https://celebbio.org/wp-content/cache/thumb/46/76bee5b1bdc2e46_400x400.jpg">
+    </div>
+    <div class="body"></div>
+    <div class="wheel w1"></div>
+    <div class="wheel w2"></div>
+  </div>
+</body>
+</html>
+  
